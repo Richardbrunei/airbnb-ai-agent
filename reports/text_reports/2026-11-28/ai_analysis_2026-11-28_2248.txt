@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-11-28 22:48 (data: 2026-11-28, model: glm-5.3, tools: 7 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House: discount-share spike.** Same-set median was flat ($387→$386, −0.3%, composition-driven only; 1 in/$545, 1 out/$422), yet discounted share jumped 35%→53% (+18 pts, above the 15-pt threshold). SQL check: ~23 constant comp-set members flipped from no discount to discounted overnight — a coordinated repricing, not composition. Suggested price held at $370, so this reads as real late-November softening pressure (matches the 11-20→26 discount ramp across all anchors); the $250 listed price needs no move, but watch for a median break below ~$375.
+
+**Downtown Dallas House: suggested-price whipsaw.** 11-26: $315 → 11-27: $375 (+19%) → 11-28: $345 (−8%), both well over the 5% rule. Median itself is stable (same-set $362 flat; churn 5-in/4-out, moderate). Top downtown movers are discount-driven (−$72, −$66). Confidence jumped to 58–60%, so treat $375 as an outlier run, not a signal.
+
+**Unexplained comp-set step on 11-27** (4→17, 9→19, 17→51): no changelog line documents a lens change — needs a methodology check before trend conclusions across the 11-27 boundary.
+
+Probes: clean — 23 live, 0 delisted today.
