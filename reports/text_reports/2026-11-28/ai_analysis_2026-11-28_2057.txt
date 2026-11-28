@@ -1,0 +1,13 @@
+AI anomaly analysis — run 2026-11-28 20:57 (data: 2026-11-28, model: glm-5.3, tools: 8 call(s))
+============================================================
+ANOMALY
+
+**Comp-set sizes tripled overnight (2026-11-27) with no changelog entry.** UT Dallas House 4→17 competitors, South Dallas House 8→19, Downtown 18→51 — far beyond the 30% threshold. No methodology change is documented for 11-27 (only 11-21's third-anchor addition), so this is most likely an undocumented search-lens/scoring change (recall the documented 2026-09-19 10→20 km widening caused the same pattern), not a market event. A lens change — but an *unlogged* one, which itself warrants a flag.
+
+**Magnitude check:** the 11-27 reported medians fell (UT −14.5%, South −15%) and UT's suggested price has slid $445→$375 over the week, but day_diff shows these are composition-driven: the same-set median on 11-28 is **flat (+0.0%) for all three anchors** — no real repricing today. South and Downtown medians on 11-27 barely moved despite +11/+33 members, consistent with a lens widening over a similar distribution.
+
+**Downtown discount share 39%→57% (+18 pts) in one day** exceeds the 15-point threshold; with the same-set median flat, this reflects renewed discounting among constant members — modest follow-on to the known soft period, but worth watching.
+
+**Probes:** 11-27 saw 1 delisted (New! Chic Richardson Retreat); 20 live on 11-28 — no error/delisting storm.
+
+**Recommendation for all anchors (all hypothetical):** treat the 11-27 level shift as a new baseline, not a price signal; suggested prices (UT $380, South $340, DT $340) look consistent with the widened sets and need no reactive change.
