@@ -1,0 +1,13 @@
+AI anomaly analysis — run 2026-11-29 23:09 (data: 2026-11-29, model: glm-5.3, tools: 5 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (n 17→14, median $386→$374.50, discount share 53%→71%)**
+The discount-share jump of +18 points crosses the 15-pt threshold. The median's -3.0% is fully repricing, not churn: same-set (14 constant members) median is identical ($386→$374.50), with heavy cuts on Sweet family house ($313→$229), Peaceful Stay Near the Pond ($453→$325), and Boho Bungalow ($371→$316). Three exits include one confirmed delisted probe (Parkside Retreat, http 410); the other two are live/likely-booked ghosts, so normal churn, not a data-quality event. Effect: last-minute post-Thanksgiving discounting wave; suggested price already drifted to $370 (53% conf) and is directionally right — holding $250 (hypothetical) remains well under market.
+
+**Downtown Dallas House (n 52→48, median $360.50→$350, disc 48%→60%)**
+8 vanished + 4 entered in one day trips the ≥5-vanished rule, but probe evidence (19 live, 1 delisted on 2026-11-29; delisted total only 8 of 110 ghosts) indicates likely-booked exits — holiday-week occupancy, not a methodology change. Median -2.9% is mild; discount share +12 pts is sub-threshold. Suggested $340 @ 57% conf is consistent.
+
+**South Dallas House (n 20→19, median $342→$340, disc 25%→37%)** — quiet, no flags.
+
+All properties hypothetical; prices/recommendations are for this fictional monitor.
