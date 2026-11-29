@@ -1,0 +1,17 @@
+AI anomaly analysis — run 2026-11-29 21:19 (data: 2026-11-29, model: glm-5.3, tools: 5 call(s))
+============================================================
+ANOMALY
+
+**Downtown Dallas House (hypothetical 2BR, listed $300), 2026-11-29:**
+
+1. **Real repricing drop:** reported median fell $360.5 → $343.0 (-4.9%, below the 8% flag), but the SAME-SET median on 39 constant members fell **$349.0 → $316.0 (-9.5%)** — this is genuine repricing, not composition. The 13 exits / 4 enters actually *masked* the decline. Top comp-set movers: Heated Salt Water Pool On A Park - No.4526 (-$107), The East Dallas Swank, Near Downtown (-$74). Likely cause: market (post-holiday softening, consistent with the downtown median sliding steadily since 11-24). Cheap inventory ($295 Lake Cliff, $265 Thornton exited) leaving doesn't explain it — repricing does.
+
+2. **Probe verdicts:** 2026-11-29 probes: 9 "live" (likely booked/blocked — well above the ≥3 threshold) and 1 delisted ("Parkside Retreat for Families & Groups," http 410 — removed from market). Heavy likely-booked flow supports real demand absorbing discounted inventory.
+
+3. **Context:** n 52→43 (-17%) is below the 30% methodology threshold; no changelog entry for 11-29; 11-27 size step-up is the documented downtown dense-pool lens, not in play today.
+
+**Recommendation check:** suggested $345 → $340 (-1.4%), no flag; conf 58%→56%. The new suggested $340 sits near the same-set repriced median ($316) — consistent with the model tracking the softening.
+
+**For the (hypothetical) Downtown listed price of $300:** the comp-set floor is eroding via active cuts; holding at $300 looks increasingly competitive, no cut warranted.
+
+UT Dallas and South Dallas: no flags (medians, churn, discount shares all within thresholds).
