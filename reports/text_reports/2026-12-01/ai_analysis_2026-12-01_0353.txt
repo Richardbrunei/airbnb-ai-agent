@@ -1,0 +1,9 @@
+AI anomaly analysis — run 2026-12-01 03:53 (data: 2026-12-01, model: glm-5.3, tools: 6 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (2026-12-01)**: Reported median jumped $374.5 → $477.43 (+27.5%) and competitors fell 14 → 10 (-29%), with 7 vanished vs 3 entered. This is composition, not repricing: the same-set median (7 constant members) is flat at $386 → $386 (+0.0%), and surviving members barely moved ($-9, $-7, $-2). The vanished members were mostly cheap ($229–$326 range: Sweet family house, Plano Family Haven, Enjoy a Peaceful Stay Near the Pond, etc.) while the entrants are high-priced ($509–$579 hot-tub/arcade 4BRs) — the median "spike" is survivorship. Probing today's vanished members found them **live** (likely booked/blocked), not delisted — likely Thanksgiving-week bookings pulling affordable 4BRs off the board. No delisted verdicts, no probe errors, discount share stable (71%→70%), suggested price $370→$360 (-2.7%, within band). No methodology change in the changelog for this date.
+
+**Implication for UT Dallas House's $250 listed price**: Do not chase the fake +27.5% median. Real comparable prices are unchanged; the $360 suggested price (low 47% confidence) remains reasonable.
+
+**Downtown Dallas House**: 13 vanished / 6 new is churn-heavy but same-set median only -2.5% ($356→$347) and probes live — consistent with booking churn, no flag. South Dallas: stable median, stable membership, nothing unusual.
