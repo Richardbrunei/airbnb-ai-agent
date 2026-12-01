@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-01 07:45 (data: 2026-12-01, model: glm-5.3, tools: 2 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (n 14→13, median $374.5→$444, +18.6%):** composition, not repricing. Same-set median (10 constant members) is flat at $385.00 (0.0%); three high-priced entrants ($509–$579) replaced four cheaper listings ($229–$416), mechanically inflating the median. However, the suggested price jumped $370→$425 (+14.9%, well past the 5% threshold) on this artifact — likely an overreaction to the composition-shifted median. Hold near $370–$385; the real market didn't reprice. (One big mover: "Enjoy a Peaceful Stay Near the Pond" $325→$460, offset by cuts elsewhere.)
+
+**Downtown Dallas House (n 48→55, median $350→$318, -9.1%; discount share 60%→71%):** also mostly composition. Same-set median fell only -2.5% ($356→$347); 16 entrants skew low ($177–$318 cluster of lofts/walkable units) vs 9 mid-price exits. Mild genuine softening — same-set repricing is negative, discounts rising. Suggested price eased $340→$325 (-4.4%, sub-threshold), consistent with the real -2.5% drift. Suggested $325 is reasonable.
+
+**South Dallas House (n 19, median $340, disc 32%):** clean — stable median, small churn, no flags.
+
+Likely cause: comp-set churn / methodology-sensitive membership, not market moves (for UT) and mild real softening (for Downtown). All prices are hypothetical-anchor fiction.
