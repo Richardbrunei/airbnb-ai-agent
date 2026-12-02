@@ -1,0 +1,9 @@
+AI anomaly analysis — run 2026-12-02 11:50 (data: 2026-12-02, model: glm-5.3, tools: 6 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (4BR, $250, hypothetical):** Median $444→$430 (-3.2%, mild), but discount share jumped 54%→78% (+24 pts, ≥15-pt threshold) — same-set median $445.85→$430.00 (-3.6%) confirms genuine repricing downward. Comp set shrank 13→9 (-31%): exits were 4 vanished members (Plano Family Haven $296, 4BR Arcade $559, Charming House in Overmead $377, Backyard Oasis $444) — likely bookings, not a lens change (no changelog entry). Suggested price fell $425→$355 (-16.5%, ≥5% flag). Signals continued post-Thanksgiving softening — consistent with the 11-20..26 soft week. Hold at $250; do not chase downward.
+
+**Downtown Dallas House (2BR, $300, hypothetical):** Reported median $318→$360 (+13.2%), but SAME-SET median $343.50→$341.00 (-0.7%) — the spike is pure composition: 15 low-priced exits ($182–$400, many Bishop Arts/loft units) vs 9 pricier entries. Churn 15 vanished ≥5 threshold. Discount share 71%→59% (12 pts, under flag). Not a market reversal; listing $300 stands.
+
+**South Dallas House (4BR, $250, hypothetical):** Median $340→$353 (+3.8%, composition; same-set -2.9%), discount 32%→38%, 3 exits. Normal churn. Probes today: 10 live, 0 delisted, 0 errors — data quality clean.
