@@ -1,0 +1,9 @@
+AI anomaly analysis — run 2026-12-02 14:28 (data: 2026-12-02, model: glm-5.3, tools: 6 call(s))
+============================================================
+ANOMALY
+
+UT Dallas House (hypothetical, listed $250) — discount share fell 54%→33% (-21 pts, threshold ≥15), and the suggested price swung $425→$395 (-7.1%) after +14.9% the prior day (both ≥5% daily moves). The same-set median only fell 3.3% ($452.93→$437.88), so this is not repricing — it's the discount flags dropping off listings and the model's confidence oscillation (58%→51%). Recommendation: treat the $395 signal as noisy; hold near $370-395, not the $425 spike.
+
+South Dallas House (hypothetical, listed $250) — discount share jumped 32%→47% (+15 pts, at threshold). Same-set median is flat ($340→$340, 0.0%) with only two modest cuts (The Reese Retreat -$39, Quite Red Oak -$18) and two exits ($340, $528). The discounting shift is real but pricing is not moving — consistent with operators adding discounts rather than cutting rates. Listed $250 remains well below the $340 median; no action needed.
+
+Downtown Dallas House (hypothetical, listed $300) — median rose $318→$341 (+7.2%), reversing a five-day decline, but the SAME-SET median is flat (-0.3%, $318→$317). The reversal is pure composition: 9 entrants skew high ($523, $570, $461…) while 8 exits skew low ($183-$354). With steady repricing and 20 live probes, zero delisted/errors today, this is churn noise, not a market move. The stable $325 suggestion looks sound.
