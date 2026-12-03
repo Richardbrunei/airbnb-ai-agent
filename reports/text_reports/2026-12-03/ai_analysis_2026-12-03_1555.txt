@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-03 15:55 (data: 2026-12-03, model: glm-5.3, tools: 2 call(s))
+============================================================
+ANOMALY
+
+**Downtown Dallas House (2BR, listed $300 — hypothetical):** comp set collapsed 56→32 (-43%, 30 exited, 6 entered) — no methodology change in the changelog, so this is membership churn, not a lens change. Critically, the SAME-SET median (26 constant members) fell $373→$334 (-10.5%): genuine repricing down, and discount share jumped to 81%. Likely booked-out cheap inventory or rapid discounting. Suggested price rose $325→$345 despite same-set softening — the composition shift (exit of many sub-$250 listings) is flattering the reported median ($341→$358). I'd not raise the anchor's price; the like-for-like market is weakening below its $300 list.
+
+**UT Dallas House (4BR, listed $250 — hypothetical):** reported median +9.0% ($438→$478) exceeds the 8% threshold, but the SAME-SET median moved only +1.4% ($502→$509) with stable n=12 — the jump is composition (3 low-priced members exited, e.g. $384 Cozy retreat, $318 Quiet cozy). Discount share jumped 33→58% (+25 pts, threshold breach), consistent with softening. The $395→$435 suggested-price swing (+10%) tracks the composition artifact, not real repricing; treat $435 with skepticism.
+
+**South Dallas House:** stable (n 18, median flat $340, discount 47→44%, churn 1/0). No flag.
+
+All anchors and figures are hypothetical test data, not real market advice.
