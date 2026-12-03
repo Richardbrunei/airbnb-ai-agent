@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-03 18:50 (data: 2026-12-03, model: glm-5.3, tools: 7 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (2026-12-03):** Discount share jumped 33%→64% in one day (+31 pts, threshold 15). The same-set median fell only −4.0% ($466.05→$447.50, n=10) — real repricing, amplified by 4 cheaper entrants ($331–$560) replacing 2 mid-tier exits. Suggested price also moved −6.3% ($395→$370), above the 5% flag. Reads as genuine softening/weekend discounting, not a data issue.
+
+**Downtown Dallas House (2026-12-03):** Two flags. (1) 20 competitors vanished in one day (threshold 5); ghost ledger shows only 8 cumulative "delisted" ever and today's 20 probes are all http 200, so the vanished are likely-booked/blocked rather than removed listings — demand, not methodology. (2) Same-set median fell −9.0% ($349.50→$318.00, n=36), past the 8% threshold; reported median actually rose +4.4% because 9 pricier entrants ($315–$586) masked deep cuts by constants (Indigo −$75, Sapphire −$56). No probe errors, no empty scrape.
+
+**South Dallas House:** Median flat at $340, discount 47→50, churn 1/0 — quiet.
+
+**Implications (all anchors hypothetical):** UT's $250 list sits far below the ~$423 comp median — the discount wave suggests holding, not chasing down. Downtown's $300 list already near the effective $318 same-set median; the booking-out of cheaper units supports holding $300–$340.
