@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-04 23:57 (data: 2026-12-04, model: glm-5.3, tools: 6 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House** (12-04, n=18, median $388, disc 56%): reported median fell -8.3% ($423→$388) with churn of 24 members (14 in / 10 out). SAME-SET median is flat ($375.50, 0.0%) — the drop is pure composition: 10 higher-priced exits (~$560–579 luxury pool homes) replaced by mid-range entrants ($255–492). Pricey exits likely booked or blocked, not a market repricing. Suggested price steady ($370→$375). Keep listed $250; no action.
+
+**South Dallas House** (n=15, median $340, disc 20%): discount share collapsed 50%→20% (-30 pts, threshold ≥15) in one day while same-set members re-priced UP +3.8%. Churn 9 (3 in / 6 out, below the 5-vanish line for exits alone). Suggested price jumped $330→$375 (+13.6%, threshold ≥5%). Softening has reversed here; the $375 suggestion merits a review, though listed $250 remains below market either way.
+
+**Downtown Dallas House** (n=32, median $351.5, disc 56%): 31 members vanished in one day (-29% comp size, 1pt shy of the 30% methodology threshold; changelog shows no lens change). Probes show zero delists/errors — ghosts are mostly "live," i.e., likely booked/blocked, so holiday-week occupancy, not a market or pipeline failure. Suggested price fell $340→$310 (-8.8%, threshold ≥5%) despite same-set median +3.9% — the drop tracks composition (cheap Bishop-Arts entrants), not real repricing. Hold at $300.
+
+All anchors hypothetical; prices are simulated.
