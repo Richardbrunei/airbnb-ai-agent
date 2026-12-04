@@ -1,0 +1,13 @@
+AI anomaly analysis — run 2026-12-04 21:31 (data: 2026-12-04, model: glm-5.3, tools: 6 call(s))
+============================================================
+ANOMALY
+
+**Downtown Dallas House (biggest flag):** comp set collapsed 45→28 (-38%) in one day — 34 gone, 17 entered — while the same-set median actually ROSE +4.6% ($398→$416). No changelog entry documents a lens/methodology change for 12-04, and the churn pattern (mid-to-premium Bishop Arts/Deep Ellum listings vanishing, cheaper ones entering) looks like a ranking/availability-scrape shift rather than a market move. The reported -2.1% median dip is composition, not repricing. Don't cut the $300 list price on this; the 12-04 suggestion ($300 @42% conf) is built on the shrunken comp set.
+
+**South Dallas House:** median flat $340, but discount share cratered 50%→20% (-30 pts, past the 15-pt threshold). Same-set repricing was +3.8% ($340→$353) with only 12 constant members and 6 exits — the discount swing is mostly churn into non-discounted entrants, not a real repricing wave. Listed $250 still comfortably below market.
+
+**UT Dallas House:** 13 entered / 10 exited (both past the ≥5 threshold); reported median -7.8% ($423→$390) but same-set median flat ($375.50, n=4 — small constant set, low confidence). Exits skewed high-priced ($559-579 pool homes), so the drop is composition. Suggested price ($375, +6.8% vs 12-03's $370) stays well under the $250 list — no action needed.
+
+**Probes:** 30 live, 0 delisted/error on 12-03+ — data quality clean.
+
+All properties are hypothetical; prices/recommendations are illustrative only.
