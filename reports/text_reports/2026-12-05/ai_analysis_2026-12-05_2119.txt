@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-05 21:19 (data: 2026-12-05, model: glm-5.3, tools: 4 call(s))
+============================================================
+ANOMALY
+
+**Downtown Dallas House: comp-set collapse (32 → 20 competitors, −37.5% in one day; 55 → 20 over two days).** 14 members exited on 12-05, 12 on 12-04, only 2 entered. This exceeds the 30% size-change threshold. Key attribution: the SAME-SET median (18 constant members) is $351.50 → $350.00, −0.4% — repricing is flat. The median held at ~$350 only because exits were spread across price tiers ($162 to $578), not a tier-specific wipeout. No changelog entry documents a lens change for downtown; probe data shows no delistings and 10 live probes today — so this looks like genuine inventory vanishing (likely holiday bookings blocking dates), not methodology or data-quality failure. Discount share 56%→65% (+9 pts, below threshold) — mild continued softening.
+
+**South Dallas House:** comp set 15 → 11 (−27%, just under threshold) with 4 gone; discount share 20%→9% (−11 pts, under threshold). Median frozen at $340 — no repricing signal. Borderline churn, consistent with the same holiday-driven scarcity.
+
+**UT Dallas House:** quiet — median $388→$390, churn 1/2, no threshold breaches. Large single-listing price swings ($122–$173) are normal individual repricing.
+
+**Implication:** Downtown's median is increasingly thin (n=20) and less reliable; the $330 suggestion (52% conf) is resting on a shrunken set. For all three hypothetical anchors, hold listed prices ($250/$250/$300) — the stable same-set medians show no repricing pressure, and the churn is demand-side scarcity, not a market shift.
