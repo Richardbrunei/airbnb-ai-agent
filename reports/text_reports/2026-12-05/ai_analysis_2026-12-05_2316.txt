@@ -1,0 +1,8 @@
+AI anomaly analysis — run 2026-12-05 23:16 (data: 2026-12-05, model: glm-5.3)
+============================================================
+NOTHING_UNUSUAL
+UT Dallas House, 2026-12-05, 19 competitors, median $390, 58% discounted — stable day, small churn, suggested $375 steady.
+South Dallas House, 2026-12-05, 13 competitors, median $340, 23% discounted — flat median, mild gradual comp shrinkage.
+Downtown Dallas House, 2026-12-05, 30 competitors, median $350, 60% discounted — median steady despite churn 4-in/6-out.
+
+(All figures are from the hypothetical monitor; anchors are imaginary.)
