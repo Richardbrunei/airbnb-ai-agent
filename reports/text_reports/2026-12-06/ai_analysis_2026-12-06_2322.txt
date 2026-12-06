@@ -1,0 +1,13 @@
+AI anomaly analysis — run 2026-12-06 23:22 (data: 2026-12-06, model: glm-5.3, tools: 3 call(s))
+============================================================
+ANOMALY
+
+**Downtown Dallas House (hypothetical 2BR, listed $300) — 2026-12-06**
+- Comp set shrank 30→25 (churn: 9 exited, 4 entered — exceeds the ≥5-vanished threshold) and median jumped $350→$385 (+10%). But the SAME-SET median for the 21 constant members is flat ($350→$350, 0.0%): the move is purely composition, not repricing.
+- Entrants are high-priced ($398–$529, e.g. "Greenville Ave M Street Complete Home", "New Build Luxury Home"); exits skew cheaper ($242–$530, several low-end: Thornton $245, Cozy 3B/2B $242, Bishop Arts Gem $264). This is comp-set membership churn likely driven by bookings/blocks or search-lens noise, not a market repricing.
+- Suggested price rose $325→$345 (+6.2%, ≥5% flag) at 55% conf — the engine is reacting to the composition-inflated median; the true like-for-like market is flat, so treat the $345 suggestion skeptically. Keep ~$300–$325 for the hypothetical anchor.
+- Ghost probe ledger: 164 live vs 9 delisted cumulative — normal, no fresh delisting signal.
+
+**UT Dallas House and South Dallas House: nothing to flag.** UT's median flat at $390 with modest churn (2/2); South stable at $340 with 2 exits, discount share shifts well under 15 points. UT's large individual moves (±$90–173) are single-listing repricing, not set-level anomalies.
+
+(All anchors and prices are hypothetical, for a simulated monitor.)
