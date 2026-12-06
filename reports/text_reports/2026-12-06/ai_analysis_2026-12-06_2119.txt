@@ -1,0 +1,3 @@
+AI anomaly analysis — run 2026-12-06 21:19 (data: 2026-12-06, model: glm-5.3)
+============================================================
+<tool_call>day_diff("2026-12-06", anchor="Downtown Dallas House")<tool_call>day_diff("2026-12-06")<tool_call>day_diff("2026-12-06", anchor="South Dallas House")
