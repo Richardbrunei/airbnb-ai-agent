@@ -1,0 +1,9 @@
+AI anomaly analysis — run 2026-12-08 03:00 (data: 2026-12-08, model: glm-5.3, tools: 8 call(s))
+============================================================
+ANOMALY
+
+UT Dallas House (hypothetical, listed $250): comp set collapsed 19→10 on 2026-12-08 (10 competitors vanished, only 1 entered — exceeds the ≥5-churn threshold and a 47% size change). Discount share dropped 63%→40% (−23 pts, above the 15-point rule). The headline median rose $390→$415.5 (+6.5%), but the SAME-SET median (9 constant members) rose only +2.8% ($400→$411) — the apparent price strength is mostly composition: cheap-to-mid listings exited ($253–$287 Cozy Furnished House, Cozy House in Murphy, Modern 3BR Retreat, North Dallas Retreat). Probe checks show no errors and no delisted verdicts (all 10 probed live, http 200), so this looks like real churn/likely bookings, not a scrape failure; the range floor jumping $253→$335 corroborates bottom-tier removal. No methodology change in the changelog for this date. Implication: the median jump is an artifact — hold the ~$380 suggestion rather than chasing it upward.
+
+Downtown Dallas House (hypothetical, listed $300): 7 vanished / 2 entered (meets the ≥5-vanished flag) but same-set median −0.9%, discount steady 60% — benign turnover in a shrinking set.
+
+South Dallas House (hypothetical, listed $250): 1 exit, same-set median flat, no issues — clean day.
