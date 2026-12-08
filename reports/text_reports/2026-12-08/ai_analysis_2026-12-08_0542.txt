@@ -1,0 +1,9 @@
+AI anomaly analysis — run 2026-12-08 05:42 (data: 2026-12-08, model: glm-5.3, tools: 4 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (2026-12-08):** comp-set median jumped $390→$415.5 (+6.5%), but the SAME-SET median (14 constant members) moved only $395→$400.50 (+1.4%). The jump is composition, not repricing: 5 mid-priced competitors exited (Cozy House in Murphy $386, North Dallas Retreat $287, Oak Grove Retreat $414, etc. — consistent with bookings, all likely-occupied) while 2 premium entrants arrived ($579, $559). The bigger issue: the suggested price leapt $370→$425 (+14.9%) — triple the digit threshold — driven almost entirely by that composition shift, while underlying repricing was flat and discount share fell only modestly (63→56%). A $250-listed hypothetical anchor should not chase a membership artifact up 15% in one day; the 370–375 suggestions of 12-03..12-06 remain the more defensible target range. The 5 vanished members meet the churn threshold, but probes show no delisted verdicts since 12-06, so this looks like organic bookings, not a market shock.
+
+**South Dallas House:** median +3.8% ($340→$353), comp set 11→10, suggestion +4.4% — all within bounds.
+
+**Downtown Dallas House:** churn 8/6 but n stable (25→27), median −1.8%, suggestion −2.9% — within bounds. Cumulative ledger (168 live / 9 delisted) is history, not today's flow.
