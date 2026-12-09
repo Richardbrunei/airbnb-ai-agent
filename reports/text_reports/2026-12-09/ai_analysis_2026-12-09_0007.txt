@@ -1,0 +1,8 @@
+AI anomaly analysis — run 2026-12-09 00:07 (data: 2026-12-09, model: glm-5.3, tools: 5 call(s))
+============================================================
+NOTHING_UNUSUAL
+UT Dallas House | 2026-12-09 | 18 competitors | median $400.5 | 44% discounted | Mild softening; all composition, no repricing
+South Dallas House | 2026-12-09 | 10 competitors | median $353.0 | 20% discounted | Flat and stable; zero churn
+Downtown Dallas House | 2026-12-09 | 33 competitors | median $354.0 | 55% discounted | Real same-set repricing down, churn normal
+
+(All anchors hypothetical. Verified: UT same-set median unchanged (+0.0%) — the -3.6% drop is new entrants, not repricing; discount shift -12pts, below 15-pt threshold. Downtown same-set median -6.7%, below the 8% trigger given recent volatility; net +6 entries (+22%) is normal churn. No delisted probes today; all probe verdicts live. No suggested-price move exceeded 5%.)
