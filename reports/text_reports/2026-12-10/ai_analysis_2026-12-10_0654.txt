@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-10 06:54 (data: 2026-12-10, model: glm-5.3, tools: 5 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (2026-12-10): 5 comp-set members vanished in one day** — the exact tripwire. Comp set fell 19→17 (-10.5%, under the 30% methodology-suspect line). Attribution via same-set median: reported median $411→$395 (-3.9%), but the 14 constant members moved only $400.50→$398.50 (-0.5%). So the median drop is ~90% composition, not repricing. Exits skewed high-priced ($457, $529, $420 pool/spa homes); one exit is probe-confirmed delisted ("Modern 5BR Plano House | Pool, Spa & Sauna" [delisted-410]), the rest look like likely-booked ghosts. Discount share steady (42%→41%); suggested price -3.7% ($405→$390), below the 5% flag.
+
+**South Dallas House:** normal. Same-set median flat ($353→$353, 0.0%); reported -3.7% is purely the 2 entrants ($334, $276). No exits.
+
+**Downtown Dallas House:** normal. Median -0.9%, discount share +10 pts (70%→80%, under 15), churn 9/7 in a dense pool — routine. Cumulative probe ledger (177 live / 10 delisted) shows no today-spike or errors.
+
+**Read:** No methodology change, no data-quality issue — this is genuine high-end inventory leaving the UT Dallas market near year-end (bookings/delistings). For the hypothetical $250 4BR listed price: hold — the real comp signal (same-set repricing) is essentially flat, so the $390 suggestion's decline is churn noise, not softening. (All properties and prices are hypothetical.)
