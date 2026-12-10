@@ -1,0 +1,8 @@
+AI anomaly analysis — run 2026-12-10 04:11 (data: 2026-12-10, model: glm-5.3, tools: 3 call(s))
+============================================================
+NOTHING_UNUSUAL
+UT Dallas House, 2026-12-10, 17 competitors, median $409.0, 47% discounted; churn/exits mix, stable repricing.
+South Dallas House, 2026-12-10, 11 competitors, median $340.0, 18% discounted; small churn, flat constant members.
+Downtown Dallas House, 2026-12-10, 29 competitors, median $343.0, 66% discounted; mild softening, within recent volatility.
+
+Notes: UT's 8 competitors turned over in one day (~26%), but the same-set median was flat ($400.50 unchanged) — the $411→$409 dip is composition, not repricing, and stays below the 30% churn flag. Downtown's 9 exits (~27%) again fall under the threshold; the same-set median fell 3.6% with several downtown-listed cuts (Diamánti -$44, Indigo -$30), consistent with its recent ±5-10% daily swings since 12-02, not a new anomaly. No suggested-price move exceeded 5% (UT $405→$400, Downtown $335→$320, South flat). One exited UT comp was flagged delisted (Modern 5BR Plano), a single removal in today's flow, and no anchor's discount share shifted ≥15 points. All properties hypothetical; listed prices are illustrative.
