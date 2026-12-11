@@ -1,0 +1,13 @@
+AI anomaly analysis — run 2026-12-11 06:38 (data: 2026-12-11, model: glm-5.3, tools: 8 call(s))
+============================================================
+ANOMALY
+
+Downtown Dallas House (2026-12-11): the headline flag. Comp set 35→26 (-26%), churn 18 new / 27 vanished, and discount share collapsed 80%→58% (-22 pts, past the 15-pt threshold). Same-set median (n=8 constants) is flat (+0.3%, $365.56→$366.75), so this is a **composition effect, not repricing** — cheaper/discounted listings (e.g. $171–$312 Bishop Arts/Fairpark units) rotated out, pricier ones ($579 Rooftop Skyline, $478 Bishop Arts) rotated in, mechanically lifting median to $361.5 and resetting discount share. Suggested price $320→$335 (+4.7%) tracks that churn, below the 5% flag but borderline. Keep Downtown listed $300; the +4% median gain is an artifact of membership, not real softening/strengthening.
+
+UT Dallas House: 9 of 17 vanished in one day (≥5 threshold), but n stayed 17, same-set median +0.7% ($384.50→$387.00), reported median flat at $395, discount 41%→53% (+12 pts, under 15). Usual churn noise; suggested price $390→$375 (-3.8%). Listed $250 stands; no market move.
+
+South Dallas House: n 12→15 (+25%, under 30%), same-set median exactly flat at $340, discount 25%→20%. Quiet day; listed $250 stands.
+
+Probes: 1 error today (worth a re-run check); 1 delisted on 12-10; the 10 delisted are cumulative, not today's flow — no anomaly. No methodology change in the changelog explains Downtown's churn; it looks like ordinary high-turnover dense-pool behavior amplified downtown.
+
+All anchors and prices are hypothetical.
