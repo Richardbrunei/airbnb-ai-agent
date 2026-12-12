@@ -1,0 +1,13 @@
+AI anomaly analysis — run 2026-12-12 08:46 (data: 2026-12-12, model: glm-5.3, tools: 3 call(s))
+============================================================
+ANOMALY
+
+**South Dallas House (2 flags):** discount share jumped 31%→50% (+19 pts ≥ 15 threshold) on 2026-12-12. Same-set median flat ($340→$340, n=14) and movers are trivial (-$6 max), so the repricing itself is calm — the discounting shift came via composition (2 exits: $340 Townhouse Sanctuary, $424 Spacious Home in DeSoto) plus members newly showing discounts. Likely calendars opening for mid-December dates; discount breadth widening without price cuts suggests demand softness. Not a pricing signal for the $250 listing yet — same-set prices unchanged — but watch one more day.
+
+**Downtown Dallas House (1 flag):** comp-set churn 5 new / 7 gone = 12 members flipped in one day (≥5 threshold; net n 30→28, -6.7%). Same-set median flat ($359, n=23); reported median fell 6.8% ($380→$354.5) purely from composition — a $421/$400/$398/$397/$372 high-price cohort exited while $199/$290 entries came in. December calendar turnover (bookings plus listing removals), not repricing.
+
+**UT Dallas House:** no trigger. Reported +5.6% median vs flat-to-down same-set (-2.4%) is composition noise from 2 exits; discount share steady at 53%.
+
+Note: Ghost ledger is cumulative (191 live / 11 delisted), so no per-day probe trigger fires.
+
+*All figures are from a hypothetical/simulated monitor — anchors are imaginary properties (listed $250/$250/$300) and no real pricing advice applies.*
