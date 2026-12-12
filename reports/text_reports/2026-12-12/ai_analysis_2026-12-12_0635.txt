@@ -1,0 +1,13 @@
+AI anomaly analysis — run 2026-12-12 06:35 (data: 2026-12-12, model: glm-5.3, tools: 5 call(s))
+============================================================
+ANOMALY
+
+**What moved (2026-12-11 → 2026-12-12, all hypothetical anchors):**
+- UT Dallas: n 17→10 (-41%), median $393→$372.80 (-5.1%), discount 53%→40%. 7 exits, 0 entries. Same-set median $369.50→$372.80 (+0.9%) — the drop is purely composition; surviving members didn't reprice.
+- Downtown: n 30→18 (-40%), median $380.375→$332.50 (-12.6%), discount 53%→67% (14-pt shift). Same-set median $393→$359 (-8.7%) — real repricing on top of composition.
+- South Dallas: n 16→14, median stable $340, discount 31%→36%. Mild, consistent.
+- Suggested prices: UT $380→$350 (-7.9%), Downtown $350→$300 (-14%) — both exceed the 5% flag.
+
+**Likely cause: methodology/data-quality, not market.** This is a synchronized comp-set collapse across all three anchors' independent scans — simultaneous mass "vanishing" (7+2+15 exits, 1 new) doesn't fit real booking behavior. Critically, the 12-12 probe ledger shows listings counted as "exited" (e.g., The Squatter House, Spacious 5BR Retreat, Rooftop Townhouse) probing **live** that same day. So they weren't booked or delisted; the scoring/comp-set selection dropped them. No changelog entry covers 12-12 (last entry 2026-11-28), so this is an undocumented lens/scoring shift or data-quality issue. Downtown's -8.7% same-set repricing may be partly genuine (top mover -54), but trust is low.
+
+**Price implication:** Don't act on the $350/$300 suggested cuts — the shrinking comp sets bias the median down and the recommendations low. Keep UT Dallas House at its $250 listing; hold Downtown at $300 pending a verified stable scrape.
