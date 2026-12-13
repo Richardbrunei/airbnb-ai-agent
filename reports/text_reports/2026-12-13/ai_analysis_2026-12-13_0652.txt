@@ -1,0 +1,8 @@
+AI anomaly analysis — run 2026-12-13 06:52 (data: 2026-12-13, model: glm-5.3, tools: 6 call(s))
+============================================================
+NOTHING_UNUSUAL
+UT Dallas House, 2026-12-13, 12 competitors, $445.5, 58% — median jump is composition only, repricing flat
+South Dallas House, 2026-12-13, 12 competitors, $340.0, 42% — stable median, mild discount-share easing
+Downtown Dallas House, 2026-12-13, 30 competitors, $361.25, 53% — normal churn, same-set prices flat
+
+(Anchors and prices are hypothetical.) UT Dallas's reported +7.3% median is entirely a composition artifact — the same-set median was $445.00 both days; exits ($253–$379) left only pricier members. All vanished listings across anchors probe "live" (likely booked/blocked), none delisted; churn counts (4/2/3) are below thresholds; suggested-price and discount-share moves are well within recent volatility.
