@@ -1,0 +1,9 @@
+AI anomaly analysis — run 2026-12-13 05:15 (data: 2026-12-13, model: glm-5.3, tools: 7 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (12-13):** comp set 15→10 (−33%), median $415→$445.50 (+7.3%). Churn 5 vanished, 0 new. **South Dallas House:** 14→8 (−43%), median $340→$280.93 (−17.4%), discount share 50%→12% (−38 pts). **Downtown Dallas House:** 28→21, median flat $354.50→$350. Cumulative churn: 20 vanishings vs 2 entries.
+
+Attribution — this is composition, not repricing: `day_diff` shows the SAME-SET median is exactly **flat (0.0%)** on both UT and South sets; the big median jumps (up for UT, down for South) come entirely from which cheaper/likelier-booked competitors dropped out. Probes on 12-13 returned 10 live, zero delisted/error, so today's flow shows booking-style exits rather than removals (ledger: 192 live / 11 delisted — no new delisted verdicts). No changelog entry documents a lens change; the 2026-09-19 10→20km shift doesn't apply here. Big single-listing movers (Longhorn +$173, Private Pool Home −$101, Modern Dallas Retreat −$127.5) are routine individual repricing, absorbed by the flat same-set median.
+
+Meaning (all properties hypothetical): comp sets are thinning ahead of the holidays — the medians are noise. UT's $405 suggested price (conf 58%) is safely held; South's $320 and Downtown's $325 are consistent with unchanged underlying prices. No pricing action warranted off today's medians; recommend watching whether exits continue — at UT n=10, further shrinkage risks unreliable stats.
