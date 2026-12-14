@@ -1,0 +1,14 @@
+AI anomaly analysis — run 2026-12-14 04:27 (data: 2026-12-14, model: glm-5.3, tools: 7 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (hypothetical, listed $250):**
+- Reported median fell -10.9% ($445.5→$397.0), but the SAME-SET median (7 constant members) is flat at $445.00 — the drop is pure composition, not repricing. 5 members vanished in one day (≥5 threshold): Cozy 3bdrm Allen, Family Haven, Backyard Oasis ($549), Cozy Family & Business, Spacious Luxury Family Home — mostly mid-to-high-priced pool homes, likely booked out for holiday weekends. 3 cheaper entrants ($366–$379) landed in, dragging the median down and pushing discount share 58%→70% (+12 pts, under the 15-pt line).
+- Suggested price dropped $395→$355 (-10.1%), exceeding the 5% threshold, on confidence that didn't improve (61%→61%) — likely overreacting to a composition artifact.
+- Verdict: holiday churn, not softening. **Don't cut the $250 list on this; the surviving comp set is repricing flat.**
+
+**Downtown Dallas House:** 6 members vanished (≥5 threshold), but same-set median only -0.6% and discount share stable — same holiday-bookings pattern, no action.
+
+**South Dallas House:** 4 exits, same-set flat, suggested +$15 to $340 — normal.
+
+All anchors and figures are hypothetical/simulated. Probe ledger clean (10 live on 12-14, no errors, no new delistings).
