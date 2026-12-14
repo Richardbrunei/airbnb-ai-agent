@@ -1,0 +1,9 @@
+AI anomaly analysis — run 2026-12-14 07:04 (data: 2026-12-14, model: glm-5.3, tools: 2 call(s))
+============================================================
+ANOMALY
+
+UT Dallas House (hypothetical, listed $250): median $445.5→$394.0 (-11.6%) and discount share 58%→77% (+19 pts) on 2026-12-14. SAME-SET median (9 constant members) fell only -3.8% ($445→$428), so the headline drop is mostly composition: 4 entrants averaging ~$342 (incl. a $253 floor price) replaced 3 mid/high exits ($294/$549/$472). The entrants also drag discount share — likely a genuine composition-driven shift, not a repricing crash; real median drift matches the mid-December softening already in the digest. Comp-set churn (3 gone) is under the 5-vanished threshold. Suggested price moved $395→$355 (-10.1%), exceeding the 5% rule — but direction is consistent with the same-set softening and rising discount share, so treat as a meaningful signal, not an error. No delisted probes today (ledger is cumulative: 195 live / 11 delisted), no empty scrapes, no suspicious floors beyond the $253 entrant (at the comp floor, plausible). Changelog has no methodology changes affecting 12-14.
+
+South Dallas House: median steady $340, disc 42%→45%, n 12→11 — nothing notable. Downtown Dallas House: median -1.2%, same-set -0.6%, disc flat — nothing notable.
+
+Bottom line for UT Dallas House's $250 listing: the model's $355 cut likely overreacts to composition; the real same-set signal supports only a mild downward nudge.
