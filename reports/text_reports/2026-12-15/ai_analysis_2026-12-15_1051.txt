@@ -1,0 +1,9 @@
+AI anomaly analysis — run 2026-12-15 10:51 (data: 2026-12-15, model: glm-5.3, tools: 6 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (2026-12-15):** comp set halved 13→7 (-46%, 7 vanished) with no changelog entry — exceeds the 30% lens-change threshold and is NOT documented. Probes show the departed members (Sweet family house, Charming House in Overmead, Dallas oasis celebration home, etc.) are all "live" (http 200) — i.e., booked/blocked, not delisted — so this looks like pre-holiday calendar sell-off plus possible partial-scrape, not a methodology change. The reported median jumped +13.2% ($394→$446), but the SAME-SET median is flat ($445.50, n=6): the move is pure composition — cheap listings ($253-$394) dropped out while survivors cluster in a suspiciously narrow $405-$473 band. With n=7, stats are fragile. Suggested price $355→$370 (+4.2%) is under the 5% flag. **Implication:** the $446 median overstates market strength; the listed $250 anchor remains well below even the true same-set level (~$445) — no repricing signal, but treat today's comp-set as possibly incomplete and re-check on the next scrape.
+
+**South Dallas (12/15):** discount share 45%→22% (-23 pts, above threshold) but same-set median flat ($340) and members merely exited — composition artifact, prices stable; no action.
+
+**Downtown Dallas (12/15):** heavy churn (12 in/10 out) yet n 30→32 and same-set median flat ($361.25); within normal dense-pool rotation.
