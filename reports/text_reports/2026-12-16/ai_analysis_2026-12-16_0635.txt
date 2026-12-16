@@ -1,0 +1,9 @@
+AI anomaly analysis — run 2026-12-16 06:35 (data: 2026-12-16, model: glm-5.3, tools: 7 call(s))
+============================================================
+ANOMALY
+
+UT Dallas House (4BR, hypothetical, listed $250): Discount-share fell 82%→67% in one day — exactly at the 15-point flag threshold — while the median held ($445.0→$444.0, -0.2%). day_diff shows the same-set median (n=9 constant members) was flat ($446→$445), so this is a composition effect, not repricing: two mid-priced discounters exited ($405 "Family Haven", $428 "Cozy Family & Business Friendly") and were replaced by $590, $324, $253 entries — the $253 and $324 entries also push the pool toward the anchor's price tier. No delisted probes, no errors; churn (3/2) is routine. Meaning: discounting peaked mid-week and is unwinding as holiday inventory tightens — no listed-price change warranted (suggestion already drifted $355→$375).
+
+Downtown Dallas House (2BR, hypothetical, listed $300): 11 exits in one day (well past the ≥5 flag), n 37→32. But same-set median moved only -2.5% ($377→$368) and reported median +1.2%; churn is symmetric with the dense, filter-widened urban pool (35→30→37→32 all week) — seasonal pre-Christmas turnover, not methodology (no changelog change). Today's probes: 10 live, zero delisted/errors. No action.
+
+South Dallas House: stable — nothing to flag.
