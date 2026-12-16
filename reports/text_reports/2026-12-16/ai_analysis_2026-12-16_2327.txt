@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-16 23:27 (data: 2026-12-16, model: glm-5.3, tools: 5 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House** (2026-12-16): median $445→$435 (-2.2%), same-set median only -1.5% — the move is repricing-light and mild. But the prior two days show flagged-grade swings that are composition artifacts: 12-14 median $445.5→$394 (-11.6%) with discount share 58%→77% (+19 pts, over the 15-pt threshold) yet same-set median only -3.8%; 12-15 reversed +12.9% to $445 with same-set median 0.0% — churn (4 in/3 out, then 3 in/5 out) is driving the reported median, not the market. Today's churn (3 in/1 out) is normal. Suggested price $365→$360 (-1.4%), under the 5% flag. Softening continues but slowly; the $250 hypothetical list price still sits well below the ~$435 median — gradual move toward $360 suggested remains reasonable, no reactive jump.
+
+**Downtown Dallas House**: competitors 37→46 (+24%), 12 entered and 3 exited in one day — this trips the "≥5 vanished or returned" rule. However, the same-set median was flat ($401.4→$400.6, -0.2%), so this is scrape-pool/churn variation in the dense 10 km downtown lens, not repricing or a methodology change (no changelog entry). The one big comp-set mover, Cozy 2 Bed 2 Bath (+$135), is a single outlier. Note: the digest's "biggest price moves" for UTD (e.g., Longhorn +$173) include raw-pool listings outside the comp set and should not drive pricing. Suggested price +$20 (≈6%, just over the 5% flag) but confidence is low (48%). Downtown $300 listing vs ~$380 median: hold; the entrant-driven median bump isn't market demand.
+
+**South Dallas House**: fully stable — median $340 unchanged, same-set median flat, 0 churn, suggested $320 (-1.5%). No action needed.
+
+(Cumulative delisted ghost count is 11 across all vanished listings — a ledger, not today's flow; no delisting burst.) All properties hypothetical.
