@@ -1,0 +1,9 @@
+AI anomaly analysis — run 2026-12-16 08:05 (data: 2026-12-16, model: glm-5.3, tools: 8 call(s))
+============================================================
+ANOMALY (mild — composition, not market)
+
+**UT Dallas House (2026-12-16):** n=13, median $443, disc 69%. The digest's day-over-day median swings on 12-14 (−11.6%) and 12-15 (+12.9%) both breach the 8% flag, but `day_diff` shows they were comp-set churn, not repricing: same-set medians moved only −3.8% (12-14) and 0.0% (12-15). A 11–13 member set is noisy: three $360s-class entrants and five low-priced exits (e.g. Cozy Furnished House $253) mechanically moved the median while Hot Tub ~Centralized Lo and Bright & Cozy 4BR trimmed $30–53. Today is stable (same-set −0.3%). No methodology change documented in the changelog for these dates. No action: hold the $250 listing; the suggested price's recent dip ($365→$355) reflects discount saturation (82%→69%), which is easing.
+
+**South Dallas House (2026-12-16):** n=11, median $340, disc 36%, zero churn, flat same-set median — quiet.
+
+**Downtown Dallas House (2026-12-16):** n=39, median $377 (+3.6%), disc 62%. Churn of 9 new/7 gone is high in absolute terms but proportional (~18% of a 39-member urban pool); all recent probes returned "live" (likely booked), none delisted, no errors. Minor new-entrant price mix-up only; hold $300.
