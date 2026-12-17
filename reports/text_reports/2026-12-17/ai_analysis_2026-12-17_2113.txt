@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-17 21:13 (data: 2026-12-17, model: glm-5.3, tools: 2 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (listed $250, hypothetical):** Reported median fell -12.9% ($435→$379) and discount share dropped 85%→64% (-21 pts, above the 15-pt threshold). But the SAME-SET median was $409→$406.5 (-0.6%) — the median drop is composition, not repricing: three higher-priced exits ($443, $338, $460) and a $292 entrant shrank n 13→11. Size change (-15%) is below the 30% methodology threshold. Real flag: suggested price $360→$330 (-8.3%, conf only 55%) — the model is chasing a composition artifact; with true repricing flat, a $330 suggestion looks overreactive. Listed price can hold.
+
+**Downtown Dallas House (listed $300, hypothetical):** Reported median -6.4% ($379.8→$355.7), but the SAME-SET median fell 15.1% ($399.2→$339) across 35 constant members — this is genuine repricing: five distinct 2–3BR listings cut $75–$140 (Cozy 2 Bed 2B $440→$300; The Diamánti $399→$310; The Gemstone, The Spinel, Bungalow similar). Churn of 10 new/11 gone (≥5) is elevated but normal for the dense downtown pool. Discount share stable (50→53%). The $350 suggestion (conf 50%) tracks real softening — reasonable for the anchor, though volatility is high.
+
+**South Dallas House:** Stable median $340, 1 exit, discounts 27→40%; no threshold breach.
+
+No probe errors, delistings, or empty scrapes today.
