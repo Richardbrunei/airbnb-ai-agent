@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-17 18:28 (data: 2026-12-17, model: glm-5.3, tools: 5 call(s))
+============================================================
+ANOMALY
+
+**Downtown Dallas House is the headline anomaly.** Same-set (24 constant members) median fell **$391.10 → $348.00 (−11.0%)** — real repricing, not composition, driven by broad cuts (Diamánti −88, Gemstone −76, Spinel −74, Lumen −19). Discounting share jumped **50% → 82% (+32 pts)**, breaching the 15-pt threshold. Suggested price dropped **$355 → $300 (−15%)**, far over the 5% limit. Churn was massive (22 exited, 9 entered; 46→33), but churn alone doesn't explain it — the surviving members cut prices. Cumulative probe ledger: 206 live, 11 delisted, no new delists today; 10 live probes on 2026-12-17 — no data-quality red flags, so this looks like genuine holiday-week softening in the dense downtown pool (consistent with the market's recent volatility). Given a $300 listed price vs a $300 suggestion, no change warranted, but confidence is only 48% — hold, re-check tomorrow.
+
+**UT Dallas House**: comp set 13→8 (5 vanished, 0 new), but SAME-SET median moved only $409.00 → $406.50 (−0.6%) — the −6.6% reported median and range narrowing are **composition effects**, not repricing. Discount share fell 85% → 62% (−23 pts, above threshold). No changelog entry documents a lens change, so the 5 vanishings warrant a watch flag; probes show no delists, so likely availability churn (booked/blocked), consistent with holiday demand. Suggestion stable at $355 (−1.4%). Keep the $250 listing; no action.
+
+**South Dallas House**: nothing unusual — 10 competitors, flat $340 median, 30% discounted, suggestion $330.
+
+(All anchors hypothetical; prices are simulated monitor data.)
