@@ -1,0 +1,13 @@
+AI anomaly analysis — run 2026-12-18 21:09 (data: 2026-12-18, model: glm-5.3, tools: 5 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (4BR, $250 hypothetical):** comp-set collapse 11→4 (-64%), far past the 30% threshold; churn 10 gone / 3 new. day_diff shows only 1 constant member, so the "median -3%" is pure composition, not repricing (same-set median $271→$253, -6.6% on a single listing — statistically meaningless). No methodology entry in the changelog for 12-18, so this is not a documented lens change. Likely booking-out ahead of holidays plus possible scrape truncation; with n=4, treat the $367.5 median as unreliable. The $330→$370 suggested-price jump (+12%) should NOT be acted on at 46% confidence.
+
+**Downtown Dallas House (2BR, $300 hypothetical):** even more extreme — comp set 45→19 (-58%), 42 exited / 16 entered, only 3 constant members. Note churn here was already elevated (15→30→37→46→45 over prior days). Heavy holiday pre-Christmas booking-out is plausible; the ghost-probe ledger is cumulative (211 live / 11 delisted), not today's flow, so it doesn't isolate this event — worth a per-day probe pass to classify the 42 vanished listings. Same-set median $424→$424: no repricing, purely composition.
+
+**South Dallas House ($250 hypothetical):** 10→9 (-10%), median +8.5% to $369 breaking a week-long $340 flat, discount share 40%→22% — modest tightening, within recent volatility. No flag-level issue beyond context.
+
+**Data quality:** one probe `error` and one `delisted` verdict since 12-11 — monitor, not alarming.
+
+**Action:** hold all anchors' listed prices; don't chase the noisy 12-18 medians/suggestions until scrape depth or booking-out is confirmed for the primary and downtown sets.
