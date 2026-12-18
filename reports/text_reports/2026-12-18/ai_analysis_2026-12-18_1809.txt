@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-18 18:09 (data: 2026-12-18, model: glm-5.3, tools: 6 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (2026-12-18):** comp set collapsed 11→4 (-64%, above the 30% threshold), with 10 vanished vs 3 entered. Reported median $379→$367.5 (-3%) is within tolerance, and the same-set reprice is only -6.6% on n=1. No changelog line documents a lens change, so this is not a documented methodology shift. Probe ledger today: 10 live, 0 delisted, 0 errors — no evidence of mass permanent removal, and the ghost ledger (211 live / 11 delisted cumulative) is consistent with mostly likely-booked/blocked exits. Likely cause: heavy December booking-out (holiday travel) plus a thin-scrape day. With n=4, the digest's numbers are statistically fragile; the confidence-48% suggested $370 should not drive action. Keep the hypothetical $250 listed price unchanged; flag the sample-size collapse for investigation (possible partial scrape) rather than reacting to price.
+
+**Downtown Dallas House (2026-12-18):** set collapsed 45→16 (-64%), 42 gone vs 13 new. Reported median +7.5% (under 8%), but same-set median (n=3) flat at $424 — the gain is pure composition, not repricing. Exits span cheap ($158-$299) and mid listings; probe data shows no delisted/error. Same holiday-booking/thin-scrape story. Do not act on the $335 suggestion (42% conf); hypothetical $300 listed price stands.
+
+**South Dallas House:** small set (9), modest churn (4 gone, 3 new), median +8.5% to $369 but driven by composition on a thin set; discount share 40→22% (-18 pts, ≥15-pt shift) — worth a watch, not action, given the small n.
+
+Recommend: re-run/verify tomorrow's scrape before treating these as market signals.
