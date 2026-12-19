@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-19 20:16 (data: 2026-12-19, model: glm-5.3, tools: 7 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (hypothetical, listed $250):** comp set collapsed 11→4 on 12-18 (10 members exited, ≥5 flag; not the 09-19 lens change — changelog ends 11-28). Probe ledger shows no delisted listings since 12-12, so the exits look like likely-booked/availability churn, not removals — but a 64% size drop wrecks the stats: today's reported median −16.2% ($367.5→$308) is pure composition (one $417 exit vs one $298 entry); the SAME-SET median was flat at $318. Discount share 75→50 on n=4 is noise. Suggested price jumped $370→$400 (+8.1%, ≥5% flag) on 52% confidence over a 4-listing set — don't chase it; the $250 listing needn't move.
+
+**Downtown Dallas House (hypothetical, listed $300):** n also halved 45→19 on 12-18; today's +10.6% median ($367→$406) is again all composition (4 premium entries $305–$600, one $251 exit); SAME-SET median flat at $382.50. No repricing signal; keep $300.
+
+**South Dallas House (hypothetical, listed $250):** stable (n 9, median $369, disc 22%, zero churn, same-set stable). Suggestion drifting to $375 reflects a tight set, but nothing actionable.
+
+Likely cause: data-quality/availability churn (holiday booking wave), not a market repricing. All figures are hypothetical-anchor monitor data, not real listings.
