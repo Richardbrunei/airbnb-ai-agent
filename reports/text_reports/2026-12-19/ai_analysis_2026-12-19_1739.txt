@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-19 17:39 (data: 2026-12-19, model: glm-5.3, tools: 7 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House:** comp set collapsed 11→4 on 12-18 (-64%), median -16.2% ($367.5→$308.0). Same-set median for the 3 constant members is unchanged ($318→$318, 0.0%) — no repricing; the entire drop is composition (a $298 entry replacing a $417 exit). Suggested price swung 330→370 (+12.1%) then 370→385 (+4.1%). With n=4, the median is noise, not signal. Keep the hypothetical $250 listed price; don't chase the recommendation.
+
+**Downtown Dallas House:** comp set fell 45→19 on 12-18 (-58%) after growing to 46 on 12-16; discount share jumped 63%→75%. Same-set median flat ($367→$367); the +4.2% reported rise is 3 high-priced entries ($480, $514, $305) against 2 exits. Same $360-at-49% recommendation is built on a halved sample.
+
+**South Dallas House:** discount share leapt 22%→50% (+28 pts, over the 15-pt threshold), though same-set median held at $354.50 — the flagged shift is one exiting member dropping out, and n is only 8.
+
+**Likely cause: data quality, not market.** The raw scrape pool itself shrank 296→263→214→171 listings/day (~20%/day decay) with no changelog entry — a degrading scrape (partial search results/blocked pages), echoing the pre-11-24 failure mode but as partial data rather than empty scrapes. Probes show 10 live / 0 delisted / 0 errors, so vanished members aren't verified exits. All anchors: treat the last two days as low-confidence; hold prices until coverage recovers.
