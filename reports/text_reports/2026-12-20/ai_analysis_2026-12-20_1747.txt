@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-20 17:47 (data: 2026-12-20, model: glm-5.3, tools: 6 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (4BR, $250 — hypothetical):** Comp set collapsed 11→4 (12-18) and 4→2 (12-20, −69% two-day). But SAME-SET medians are nearly flat ($401.40→$398.50, −0.7%; 12-17→18 n=1: $271→$253): the reported +29.4% median jump is purely composition — cheap members (Cozy Furnished House $253, Malibu Estates $298) exited. Ten vanished 12-18 with no delistings in the probe ledger (all probes live; cumulative 216 live / 11 delisted, no new delists). Likely holiday-week bookings, not a lens change (no changelog entry) — but n=2 makes the digest numbers unusable. Suggest-price $400→$385 (−3.8%, under threshold, conf 50). Keep listed price $250; ignore the noisy median.
+
+**Downtown Dallas House (2BR, $300 — hypothetical):** n 22→14 (−36%) with 10 gone, 2 entered; SAME-SET median −2.4% ($419→$409) — again composition. The two big "+$188/+189" movers are exited listings' final observations, not repricings. **Flag: suggested price $365→$305 (−16.4%, conf 39)** — driven by a shrinking comp set, not stable-member repricing. Listed price $300 already matches; don't chase the signal down.
+
+**South Dallas House (4BR, $250 — hypothetical):** Stable: n 9→10, median $369→$377.9 (+2.4%), disc 22→50% (+28 points — flag, but driven by 1-2 members of a small set; movers are modest). Suggest $375→$380 (+1.3%). No action.
+
+No probe errors, no empty scrapes, no documented methodology change after 2026-11-28.
