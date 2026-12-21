@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-21 23:35 (data: 2026-12-21, model: glm-5.3, tools: 5 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (12-21):** Reported median fell $398.2→$318.0 (-20.1%) and discount share jumped 0%→40% in one day. day_diff shows the SAME-SET median (2 constant members) flat at $398.2→$397.8 (-0.1%) — the move is pure composition: 3 listings entered at $285/$253/$459, pulling both median and discount share down. More concerning: the comp set collapsed 13→11→13→11→4→4→2 over the week. With n=2, the median and the suggested price ($360→$375, ±8% swings) are statistically meaningless; yesterday's 2-member snapshot explains the fake reversal. No delisted-status entries today among comp-set probes (1 delisted elsewhere). This is a small-sample data-quality problem, not repricing — the $250 listed price should not be cut on this signal; wait for a recovered comp set.
+
+**Downtown Dallas House:** 18→23 (+28% size), median +6.3%, discount 61→48 (-13 pts, sub-threshold). SAME-SET median flat (+0.3%) over 14 constants; 9 entrants (mostly $318-$578) vs 4 cheap exits ($269-$475) — composition, consistent with pre-holiday churn, not an anomaly. Probe ledger: 34 live, 1 delisted on 12-20/21.
+
+**South Dallas House:** n stable at 10, median unchanged, discount 30→50 (+20 pts — over threshold, but driven by repricing within a stable set, e.g. Modern Dallas Retreat -127.5 and Bright & Modern -53). Moderate price softening worth watching; suggested price eased $380→$350.
+
+All anchors and prices are hypothetical.
