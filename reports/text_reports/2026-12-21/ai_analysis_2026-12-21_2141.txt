@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-21 21:41 (data: 2026-12-21, model: glm-5.3, tools: 4 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (primary): comp-set collapse.** Competitor count fell 13→11→4 on 2026-12-18 (−64% vs 12-16), with 10 members exiting in one day and no new lens documented in the changelog (the only lens change was 2026-09-19). Day_diff 12-17→12-18: SAME-SET median is just n=1 ($271→$253); the reported median since then rests on 2–4 members, so 12-18's median drop, 12-19's −16% median fall, and 12-20's 0% discount share are small-sample noise, not market moves. Suggested price swung 330→405 (+22%) across 12-17→12-20 at ~50% confidence — unusable on n≤4. Likely cause: data-quality/scrape or scoring filter issue (check whether the 10 exited listings were probed as delisted/blocked, not a real market event). Recommendation: do not reprice off this comp set until membership stabilizes; $250 stays, treat the $405 suggestion as low-trust.
+
+**South Dallas House:** Median flat ($377.9, same-set n=10, zero repricing effect), but discount share jumped 30%→50% (+20 pts) in one day — flags the discounting threshold. Mild discounting deepening, not a crash; $250 listing unaffected, $350 suggestion roughly reasonable.
+
+**Downtown Dallas House:** Reported median +6% ($380.5→$403.2), but SAME-SET median n=13 is flat ($398) — pure composition effect from 9 entrants/5 exits (churn 31%, below the 30%-size-change bar). Delisted=12 is a cumulative ledger, not today's flow. No action; listed $300 fine.
+
+All properties hypothetical; all figures illustrative.
