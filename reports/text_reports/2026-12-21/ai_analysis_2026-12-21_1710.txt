@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-21 17:10 (data: 2026-12-21, model: glm-5.3, tools: 6 call(s))
+============================================================
+ANOMALY
+
+**Primary: UT Dallas House comp-set collapse (not a market move).** Competitor count crashed 13→4 on 12-18 and has since decayed to just 2. The 12-18 day_diff shows 10 members exiting (4BR Arcade/Foosball, Plano Pool Retreat, etc.) with only 3 entering — a 64% size drop with no changelog entry documenting a lens change. With n=2, every derived stat is noise: the reported median (-4.2% today) is 1-for-1 composition churn (a $285 entered, a $318 exited; the one constant member repriced just -0.2%). Discount share 50%→0% and suggested-price swings (+8-12% single-day moves: $330→$370→$400→$380) reflect two listings, not the market. Data quality: expect unreliable recommendations until the set rebuilds.
+
+**Downtown Dallas House: real market signals.** Median +6.3% today, but the SAME-SET median (n=12 constant) moved only -1.1% — the gain is from cheap exits ($245-$317) and pricier entries ($578 rooftop, $548 luxury build), i.e. booking-out of the low tier. Discounting share dropped 61%→42% (-19 points, past the 15-pt threshold), consistent with holiday tightening, not scraping error. Suggested price $360→$390 (+8%); anchor listed at $300, a cautious move toward ~$340-360 looks defensible.
+
+**South Dallas House:** median -2.4%, discount +14 pts, churn 0/1 — quiet day, no flag.
+
+All properties and prices here are hypothetical model artifacts, not real listings.
