@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-22 19:56 (data: 2026-12-22, model: glm-5.3, tools: 5 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (2026-12-22):** Discount share jumped 40%→60% (+20 pts). day_diff: same-set median flat ($301.50), one $545 entry / one $459 exit — repricing stable; the discount shift is real but tiny-set noise (n=5). Suggested price fell $375→$350 (-6.7%, ≥5% threshold) at 50% conf. Hypothetical $250 list sits far below the $318 median; no move needed on weak-confidence signals.
+
+**Downtown Dallas House (2026-12-22):** Median $404.4→$353.0 (-12.7%) and 7 competitors vanished (2 new). Probe ledger: 10 live probes on 12-22, zero delisted/errors — vanishings look like likely-booked/availability, not delistings; cumulative delisted (12) unchanged. Per-member prices show genuine repricing cuts (-$13 to -$38 across many incumbents), so the drop is a real market softening plus booked-out churn — consistent with post-holiday-Decem date rate decay, not methodology (no changelog entry) or data-quality failure.
+
+**South Dallas House:** Median/discount flat, same-set +0.0%, churn 0/0 — clean.
+
+Downtown's $300 list remains well below median; softening supports holding, not cutting. All properties hypothetical.
