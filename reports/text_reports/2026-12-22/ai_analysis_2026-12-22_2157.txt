@@ -1,0 +1,13 @@
+AI anomaly analysis — run 2026-12-22 21:57 (data: 2026-12-22, model: glm-5.3, tools: 5 call(s))
+============================================================
+ANOMALY
+
+**Downtown Dallas House (hypothetical 2BR, listed $300):**
+- Median fell $404.40 → $357.99 (−11.5%, threshold 8%) while the comp set shrank 23 → 20. Same-set median (18 constant members) fell $397 → $367 (−7.6%), so most of the drop is genuine repricing, not just composition: 6 of the top 7 movers cut prices (Aquara 2BDTownhouse $404→$354; 4-Story Smarthome −$24; Cozy Home Near Zoo −$22; Spacious 2BR Old East Dallas −$15), and the 5 exited members averaged ~$411 (above the prior median), compounding the fall. With ~2 of 3 exits likely booked (probe ledger: 224 live vs only 12 delisted overall; today's probes show 14 live, 0 delisted), this looks like a real holiday-softening move, not data quality — but it hit the threshold.
+- Suggested price also moved $350 → $320 (−8.6%, threshold 5%) at weak confidence (35%), directionally consistent with the market.
+
+**UT Dallas House (hypothetical 4BR, listed $250):** discount share jumped 40% → 60% (+20 pts, threshold 15). Tiny set (n=5) makes this one or two listings flipping to discount status; same-set median unchanged at $301.50, so no repricing signal — note it, but treat with low confidence.
+
+**South Dallas House (hypothetical 4BR, listed $250):** stable — n=10, median $377.91 flat, discount share 50%, zero churn, suggested price $350 unchanged.
+
+Implication: none of these hypothetical anchors is listed; if Downtown's softening persists another day, its suggested price around $320 (vs $300 listed) would close toward listing level.
