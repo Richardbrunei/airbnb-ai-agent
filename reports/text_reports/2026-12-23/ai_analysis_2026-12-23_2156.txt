@@ -1,0 +1,13 @@
+AI anomaly analysis — run 2026-12-23 21:56 (data: 2026-12-23, model: glm-5.3, tools: 2 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (hypothetical, listed $250):**
+- Comp set shrank 5→3 (−40%, above the 30% threshold) with no recent changelog entry documenting a lens change — this is churn, not methodology. One exit ("Interns, Medical students…") is confirmed **delisted (probe 410)**.
+- Same-set median flat ($318→$318); the $0 reported change is real (no repricing signal).
+- **Suggested price fell $365→$320 (−12.3%)**, well above the 5% flag line, though confidence is low (45%) and the comp set is now only 3 listings — the recommendation is unstable on thin data, not evidence of a market move. Hold the $250 list; don't chase the model output.
+
+**Downtown Dallas House (hypothetical 2BR, listed $300):**
+- Comp set jumped 20→26 (+30%): 9 entered, 3 exited, no changelog documenting a methodology change. Same-set median −0.3% ($354→$353), so the set-size change is a scrape-pool churn artifact, not repricing. Discount share 50→62% (+12 pts, under the 15-pt line). Suggested price $320→$325 (+1.6%), fine. No action on the $300 list.
+
+**South Dallas House (hypothetical, listed $250):** n 10→9, median +2.4% to $386.83, discount +6 pts, 1 exit, suggested price +2.9% — all within normal bounds. Nothing unusual.
