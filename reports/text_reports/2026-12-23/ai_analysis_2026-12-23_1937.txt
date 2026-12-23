@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-23 19:37 (data: 2026-12-23, model: glm-5.3, tools: 3 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (listed $250):** Suggested price fell 365→320 (-12.4%), while comp-set size dropped 5→3 (-40%) and 1 member exited as delisted (410). Same-set median unchanged ($318→$318), so the set shrink is composition, not repricing — but n=3 is far too thin for a $365→$320 recommendation at only 44% confidence. Treat today's suggestion as noise, not evidence.
+
+**South Dallas House (listed $250):** Discount share jumped 50%→71% (+21 pts) and set size fell 10→7 (-30%); same-set median flat ($369). Suggested price 350→325 (-7.1%) at 46% conf. The discount spike and shrink are driven by the three mid/upper-price exits ($535, $387, $340) — composition again, but the surviving members are uniformly softening (-7, -1). Soft real trend, small signal.
+
+**Downtown Dallas House (listed $300):** 5 exits in one day (of 20) — hits the ≥5-churn threshold — plus suggested price +6.3% (320→340). But same-set median -0.3% ($354→$353) and same-size median barely moved; churn is routine dense-pool rotation. The +6% suggestion at 37% conf contradicts the flat comp median — likely noise.
+
+**Verdict:** Methodology/data-quality issue, not market. No lens change in the changelog; the 2026-11-28 retry change is unrelated. Real repricing is ~flat everywhere (same-set medians +0/-0.3%). Hold all three list prices; raise confidence thresholds for small-n comp sets (UT n=3, South n=7). All prices hypothetical.
