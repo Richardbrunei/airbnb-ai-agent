@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-24 21:59 (data: 2026-12-24, model: glm-5.3, tools: 6 call(s))
+============================================================
+ANOMALY
+
+**Downtown Dallas House (2026-12-24):** comp set shrank 26→21, with 11 competitors vanishing in a single day (≥5 threshold) — 6 entered, 11 exited (e.g. Downtown Loft No.1814, Huge Ceilings! Pool Piano, Heated Salt Water Pool No.4526). All recent probes returned "live" (20 live on 12-24, no delisted/error), so these are likely churn in a dense, fast-turning downtown pool rather than data-quality failure or genuine removal. The drop looks composition-driven: reported median only -1.7% ($356→$350), and the SAME-SET median fell -7.1% ($359→$333.60) — still under the 8% flag but confirms real repricing downward (movers: Stylish 3 Bed Townhome -60, Downtown Home-Patio Deck -35). Discount share rose 62%→71% (+9 pts, under 15-pt threshold). Size change -19%, under the 30% methodology threshold; no changelog entries affecting lenses. Suggestion ticked up $325→$350 at 40% confidence — a low-conviction blip, no actionable signal. With a hypothetical $300 list, evidence points modestly downward; hold.
+
+**UT Dallas House (2026-12-24):** n=4, median -5.2% ($318→$301.5, same-set actually +3.2%) — noise on a tiny set, not a market move. However the suggested price fell $320→$295 (-7.8%, ≥5% flag) with confidence at just 40%. Given a 4-member comp set, this recommendation should not be trusted; keep the hypothetical $250 list unchanged and note the signal weakness.
+
+**South Dallas House:** clean — median -4.6% fully composition-driven (two DeSoto exits), same-set median flat, no flags.
+
+All properties and prices are hypothetical; recommend no real actions.
