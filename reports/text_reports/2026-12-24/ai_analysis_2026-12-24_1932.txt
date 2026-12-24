@@ -1,0 +1,14 @@
+AI anomaly analysis — run 2026-12-24 19:32 (data: 2026-12-24, model: glm-5.3, tools: 2 call(s))
+============================================================
+ANOMALY
+
+**Downtown Dallas House (2026-12-24)** — the flag is concentrated here:
+- Comp-set size fell 26→17 (-35%, ≥30% rule). No changelog entry documents a lens/methodology change in December, so this looks like real market flow, not a lens shift.
+- Reported median jumped $356→$398 (+11.8%), but the SAME-SET median (12 constant members) actually **fell 3.9%** ($389→$374). The +11.8% is pure composition: 14 low-to-mid-priced exits ($169–$519) vs 5 entrants clustered $346–$503.
+- 14 vanished competitors (≥5 rule). Ghost-probe ledger is cumulative (226 live / 12 delisted), so I can't split today's 14, but the ledger's 95% "live" ratio suggests most are likely-booked/blocked (holiday week), not delisting — a probe-level check is warranted.
+- Discount share rose 62%→76% (+14 pts, just under threshold, same composition skew).
+- Suggested price moved $325→$370 (+13.8%, ≥5% rule) at only 47% confidence — it is chasing the composition artifact, not repricing. Hold near the current $300–$325 zone; the like-for-like market is softening, not firming.
+
+**UT Dallas House** — discount share 67%→25% is a big number but on n=4; SAME-SET median is flat (+0.0%, $285.50), churn 2/1, suggested price +2.9%. Noise from a tiny set, not an anomaly. **South Dallas House** — 2 exits, median -4.4%, suggested +1.6%: within normal softness, no flag.
+
+All properties hypothetical; prices are simulated.
