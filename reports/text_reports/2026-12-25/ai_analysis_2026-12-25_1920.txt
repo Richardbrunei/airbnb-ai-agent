@@ -1,0 +1,13 @@
+AI anomaly analysis — run 2026-12-25 19:20 (data: 2026-12-25, model: glm-5.3, tools: 3 call(s))
+============================================================
+ANOMALY
+
+All three anchors jumped 2026-12-25, but same-set medians show near-zero repricing — this is composition churn, not a market move.
+
+- **UT Dallas House**: reported median +30.3% ($301.50→$392.80), but the same-set median (only 1 constant member) is flat at $318.00. Four entrants ($306–$526, e.g. The Hidden Haven $465, FIFA HQ $526) replaced three cheaper exits; one exit is a delisting (HTTP 410, "Interns, Medical students…"). With n=4–5, a 75% membership swap fully explains the jump.
+- **South Dallas House**: discount share collapsed 57%→11% (−46 pts) on n=7→9 with 5 exits/7 entrants; same-set median flat ($388.43). High holiday-weekend churn + small set.
+- **Downtown Dallas House**: median +13.6% ($350→$397.50) yet same-set median actually fell −10.7%; 19 exited / 18 entered in one day, and discount share swung 71%→40%. The median "gain" is entirely higher-priced replacements (Le Clerc $510, Peach & Palm $522).
+
+No methodology/lens change is in the changelog; this looks like genuine extreme holiday turnover (delistings + new bookings leaving the pool) against a small-N lens. Data quality is otherwise clean (delisted ledger: 12 total).
+
+**Implication**: The anchor prices ($250/$250/$300, hypothetical) need no reactive change — the $295→$385 suggested-price swings this week reflect volatile, unrepresentative small comp sets, not real repricing. Discount these signals until sets stabilize.
