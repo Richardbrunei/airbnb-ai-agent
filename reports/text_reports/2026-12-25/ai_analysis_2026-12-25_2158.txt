@@ -1,0 +1,12 @@
+AI anomaly analysis — run 2026-12-25 21:58 (data: 2026-12-25, model: glm-5.3, tools: 3 call(s))
+============================================================
+ANOMALY
+
+**What moved (2026-12-25, all hypothetical/imaginary market):**
+- UT Dallas House: median $301.5→$385.9 (+28%), n 4→8 (+100%); SAME-SET median **-3.1%** — the jump is pure composition: 6 entrants skew high ($306–$526) while the 2 constants repriced down. Suggested price $295→$380 (+29%).
+- South Dallas House: n 7→12, median +5.8%, but SAME-SET median **-5.3%**. Discount share 57%→33% (-24 pts) — over the 15-pt threshold, though driven largely by membership swap (8 in / 3 out), consistent with the entrants being mostly non-discounted.
+- Downtown Dallas House: median +13.5% reported vs SAME-SET **-11.2%**; churn 22 new / 17 gone (~80% turnover); discount share 71%→38% (-33 pts).
+
+**Likely cause:** methodology-adjacent volatility, not a market move. Post-Christmas scrape churn — high-priced holiday listings exiting/entering — inflates medians while surviving members actually repriced *down*. One delisting (410) is routine; probe ledger healthy.
+
+**Implication:** The +$85 UT suggestion overreacts to composition. Underlying repricing is flat-to-soft; anchors' $250/$300 listings remain below even the constant-member medians, but I'd treat today's spike as noise, not a repricing signal.
