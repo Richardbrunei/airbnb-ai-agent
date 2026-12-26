@@ -1,0 +1,8 @@
+AI anomaly analysis — run 2026-12-26 20:53 (data: 2026-12-26, model: glm-5.3, tools: 3 call(s))
+============================================================
+NOTHING_UNUSUAL
+UT Dallas House, 2026-12-26, 8 competitors, median $388.6, 62% discounted — stable same-set repricing, mild discount uptick.
+South Dallas House, 2026-12-26, 12 competitors, median $390.4, 25% discounted — flat median, zero churn, quiet day.
+Downtown Dallas House, 2026-12-26, 26 competitors, median $401.0, 38% discounted — steady, normal holiday-week turnover.
+
+(Notes: UT's discount share rose 12 points — under the 15-point threshold — and the suggested price fell 5.3% ($380→$360), consistent with this week's low-confidence ±$20-40 oscillations, not a directional signal. All prices are hypothetical.)
