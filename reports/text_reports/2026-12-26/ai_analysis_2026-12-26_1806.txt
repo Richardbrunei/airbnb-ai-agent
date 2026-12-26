@@ -1,0 +1,13 @@
+AI anomaly analysis — run 2026-12-26 18:06 (data: 2026-12-26, model: glm-5.3, tools: 9 call(s))
+============================================================
+ANOMALY
+
+12-25→12-26 (UT Dallas House): comp set 8→7, median $385.9→$379 (-1.8%), but discount share jumped 50%→71% (+21 pts, threshold 15). SAME-SET median of 7 constant members was flat ($379→$379), so the repricing signal is nil; the discount jump comes from existing members (The Sycamore Retreat $306→$245, -20%) crossing the discounted threshold — real softening within a stable set.
+
+South Dallas House: reported median +8.6% ($390.4→$423.9) — hits the 8% flag — but SAME-SET median +0.2%; purely compositional (2 low-priced exits: Modern Dallas Retreat, Cozy Guesthouse). Discount share 57→33→20 over two days is a churn artifact, not repricing.
+
+Downtown Dallas House: 26→18 competitors (-31% size, 8 vanished) and 12-25 saw 17 exits/22 entries with median $350→$397 but SAME-SET median -11.2%. Extreme turnover in the dense downtown pool around Christmas; no probe errors or delistings (30 probes, all live today).
+
+Suggested prices moved <5% day-over-day for all anchors; no probe errors.
+
+Verdict: likely composition/churn effects amplified by small sets and holiday-weekend churn, not a repricing market shift. Prices: UT's $250 hypothetical list remains well below median but hold — same-set flat. No evidence supports repricing; recommend re-checking after churn stabilizes. All properties/figures are hypothetical monitor data.
