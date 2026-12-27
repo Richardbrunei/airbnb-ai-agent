@@ -1,0 +1,13 @@
+AI anomaly analysis — run 2026-12-27 21:28 (data: 2026-12-27, model: glm-5.3, tools: 3 call(s))
+============================================================
+ANOMALY
+
+Medians are quiet, but the recommendation engine is swinging:
+
+- **UT Dallas House**: median $388.6→$388.0 (-0.2%); same-set +3.7% — no median anomaly. Discount share 62→71% (+9 pts, under threshold). Suggested price steady $360.
+- **South Dallas House**: median +5.6% ($390.4→$412.4), fully from same-set repricing (+5.6%) — real but below the 8% bar. **Suggested price dropped $400→$360 (-10%)** while the comp-set median *rose* — a contradiction between the recommendation model and observed market strength.
+- **Downtown Dallas House**: median +5.7% ($401→$424) but **same-set median flat (0.0%)** — purely composition (3 new/4 gone, mid-price entrants). **Suggested price fell $405→$370 (-8.6%)** opposite the reported median rise; confidence only 52%.
+
+Likely cause: **model, not market** — same-set comps show modest strength (UT +3.7%, South +5.6%) yet two anchors' recommendations fell 8–10% in one day, presumably the recommender reacting to the reported median/composition or discount-share noise rather than same-set repricing. Churn (≤4 members/day) is within normal holiday-week volatility; no delisted probes, no scrape issues.
+
+Meaning: hold the $250 (4BR) / $300 (2BR) listed prices (hypothetical); treat today's suggested drops as low-confidence noise, not evidence to cut. Worth a look at the recommender's sensitivity to comp-set churn.
