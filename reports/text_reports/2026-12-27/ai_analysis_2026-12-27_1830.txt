@@ -1,0 +1,9 @@
+AI anomaly analysis — run 2026-12-27 18:30 (data: 2026-12-27, model: glm-5.3, tools: 6 call(s))
+============================================================
+ANOMALY
+
+**What moved (2026-12-27):** Downtown Dallas House comp set: median $401.0→$440.0 (**+9.7%**, above the 8% threshold), n 26→19, discount share 38%→47%. Same-set median (17 constant members) was **flat (-0.7%)** with several downward repricings (Mr. Nomad -52, Skyline Views -35) — the "jump" is pure composition: 9 exited members were mostly below-median ($268–$447, several under $350). South Dallas lost 6 of 12 members overnight (same-set median -4.6%; no delists found). UT Dallas churned 4/8 with a flat same-set median. No new changelog lines document a lens change; no probe errors, delists, or zero scrapes.
+
+**Likely cause:** market, not methodology — mass bookings/dates-rolling-off in the post-holiday week (ghost ledger: 235 live vs 12 delisted; today's probes all live). Exits at the cheap end of the downtown pool inflated the reported median.
+
+**Implication:** All three anchors are hypothetical (listed $250/$250/$300; figures are simulated market data). For Downtown, the suggested $420 (56% conf) is chasing a composition artifact; the true repricing signal is mildly softening — I'd discount the +9.7% headline and treat $420 as an upper bound. UT's suggested $350 and South's $335 are consistent with flat-to-softening fundamentals; small comp sets (n=5/6) make these medians noisy — low confidence either way.
