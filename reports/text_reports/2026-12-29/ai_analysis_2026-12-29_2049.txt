@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-29 20:49 (data: 2026-12-29, model: glm-5.3, tools: 7 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (primary):** 2026-12-29 median fell $429.3→$379.0 (-11.7%) and discount share jumped 33%→57% (+24 pts) on churn of 4 new / 3 gone in a 6-member set. day_diff attribution: SAME-SET median (3 constant members) is flat ($417→$417, 0%) — the entire drop is composition, i.e., a $575 and a $442 exit replaced by cheaper entrants ($318, $253). Critically, one exit ("Interns, Medical students...") was **delisted (HTTP 410) — a genuine removal from market**, worth tracking but not systemic: today's probe ledger shows 50 live / 0 delisted / 0 errors. No methodology change in the changelog; no probe errors; no suspicious floors.
+
+**South Dallas House:** median $438.0→$386.8 (-11.7%) — same story: same-set median flat ($438→$438), pure composition (2 entrants incl. a low $189), no churn-out. No real repricing pressure.
+
+**Downtown:** median flat, discount share within 10 pts — noise.
+
+Net: headline medians moved ~12% but repricing is zero; the move is churn around the holidays, plus one confirmed delisting. Pricing signal: the repricer's $365-$395 suggestions over the past week track the volatile median, not the stable same-set level (~$417) — for the hypothetical $250 listing, hold; treat today's dip as artifact, not softening. (All prices/recommendations refer to imaginary anchors.)
