@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-29 01:06 (data: 2026-12-29, model: glm-5.3, tools: 2 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (2026-12-29):** Reported median fell 8.5% ($429.3→$392.9) and discount share jumped 17 pts (33%→50%). However, the same-set median of the 3 constant members is flat ($417, 0.0%) — this is pure **composition churn**, not repricing: cheap entries ($253, $318, $450) replaced expensive exits ($575, $442, $285, incl. one delisted). Not a real market move; no price action warranted beyond the current $370 suggestion (~48% above the hypothetical $250 list).
+
+**Downtown Dallas House (2026-12-29):** Comp-set size dropped 21% (24→19) with 8 competitors vanishing in one day (3 entered). Same-set median of 16 constant members is flat ($433), and the reported -1.7% median plus 10-pt discount-share rise (58%→68%) is again composition-driven. The 8 exits (mostly no delisted verdicts) look like **likely bookings/blocking** around New Year's rather than data loss — worth a probe-check if it persists. Movers are small ($3 changes). Methodology unchanged per changelog (nothing after 2026-11-28).
+
+**South Dallas House:** No churn (0 in/0 out), median flat $438, only minor price cuts (-$53 max) — healthy, no action; $365 suggestion stands.
+
+Note: churn on a holiday weekend (Dec 28–29) with flat same-set medians across all three anchors suggests normal turnover, not a market shift — the "anomalies" resolve to composition effects. All figures are hypothetical/simulated market data.
