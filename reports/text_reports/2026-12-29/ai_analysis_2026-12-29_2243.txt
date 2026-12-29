@@ -1,0 +1,7 @@
+AI anomaly analysis — run 2026-12-29 22:43 (data: 2026-12-29, model: glm-5.3, tools: 3 call(s))
+============================================================
+ANOMALY
+
+UT Dallas House (2026-12-29, hypothetical): reported median fell $429.3→$398.0 (-7.3%) and discount share jumped 33%→62% (+29 pts, past the 15-pt threshold), while churn hit 5 entered / 3 exited — meeting the "≥5 returned in one day" trigger. SAME-SET median (n=3 constant members) is flat at $417 — this is pure composition, not repricing. One exiting member ("Interns, Medical students, or traveling Nu…", $285) probed **delisted-410** (removed from market), a single delisting; the other exits are price moves ($575→out, large movers like Longhorn +$173, Cozy Family Retreat -$156 look like peak-season holiday pricing swings, consistent with late-December volatility). Composite signals say: not a market crash; expect the median to mean-revert as the comp set re-fills. No change warranted to the listed $250 on this basis — suggested $395 @ 59% conf is already reflecting the noisy comp-set, and confidence is modest.
+
+South Dallas (7→9, median $438→$386.8, -11.7%) is likewise composition-only (SAME-SET flat, $438); movers ≤$53. Downtown Dallas (24→32, median flat $411; +33% size, disc 58→38) is a dense-pool return wave with flat same-set median ($424) — no market move. No suggested-price moves hit the 5% threshold on any anchor.
