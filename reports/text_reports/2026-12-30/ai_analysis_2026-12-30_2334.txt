@@ -1,0 +1,11 @@
+AI anomaly analysis — run 2026-12-30 23:34 (data: 2026-12-30, model: glm-5.3, tools: 4 call(s))
+============================================================
+ANOMALY
+
+**UT Dallas House (12-30):** reported median jumped +16.8% ($398→$465) and discount share 62%→83% (+21 pts, over threshold), but the SAME-SET median (5 constant members) was flat at +0.9% ($446→$450). The move is pure composition: three cheaper competitors exited ($417/$369/$379) and a $480 entrant joined a now-tiny n=6 set. Not a repricing event; n=6 makes day stats noisy.
+
+**South Dallas House (12-30):** median +6.6%, but same-set median 0.0% ($412.41 unchanged). Three exits (incl. the $189 low outlier) inflated the median slightly. Discount share steady at 33%. Benign composition churn.
+
+**Downtown Dallas House (12-30):** median -8.1% ($411→$377.8), crossing the ≥8% flag, and discount share 38%→61% (+23 pts). But same-set median fell only -1.8% ($428.50→$421); the drop is driven by churn of 12 out / 11 in — several cheap entrants ($164, $168 lofts, $259 bungalow) replacing pricier listings, consistent with New Year's weekend inventory churn and markdowns (multiple $10–53 cuts by stayers). Comp-set size only 32→31, well under the 30% methodology threshold.
+
+**Verdict:** all three flagged moves are composition-driven, not repricing. Downtown's genuine discounting (-1.8% repricing, 61% discounted) supports modest downward pressure: its $375 suggested (-10% vs 12-29's $415) is composition-inflated too — treat as soft guidance. UT/South medians (~$412–465) remain far above the hypothetical $250 listings; no price action warranted beyond the model's usual $375–390 band. Note: all figures are from a hypothetical/scenario monitor, not real market data.
