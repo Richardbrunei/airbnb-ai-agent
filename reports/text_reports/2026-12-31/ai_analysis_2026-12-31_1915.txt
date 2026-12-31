@@ -1,0 +1,9 @@
+AI anomaly analysis — run 2026-12-31 19:15 (data: 2026-12-31, model: glm-5.3, tools: 6 call(s))
+============================================================
+ANOMALY
+
+**Downtown Dallas House** (2BR, listed $300, hypothetical): comp set shrank 31→22 (-29%, just under threshold) with 15 members gone in one day — well past the ≥5-vanished trigger. Exits skew high-priced ($417–$568 Bishop Arts, rooftop, pool listings), and all probes today returned "live" (10/10), consistent with NYE bookings/blocks rather than delistings (only 12 delisted ever). Reported median was flat (+0.6%) but the same-set median (16 constants) fell -4.5% ($371.50→$354.91) — genuine repricing downward, echoing December's softening; 5 of 6 top movers cut prices. I'd hold $300–$335; the comp-set shrink is demand, not a lens change (no changelog entry after 2026-11-28).
+
+**UT Dallas House** (4BR, listed $250, hypothetical): reported median +4.9% ($465→$488) is composition only — same-set median flat at $450; a $578 entrant plus three exits, n=4 (small samples make the median noisy). Discount share 83%→75%. However, the suggested price fell 6.4% ($390→$365) with confidence dropping to 50% — a flagged recommendation move, though its direction tracks the same-set softness, so it's defensible.
+
+**South Dallas House** (4BR, listed $250, hypothetical): clean — +6.2% median is composition (same-set flat), discount share steady. No action.
